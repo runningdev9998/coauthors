@@ -1,0 +1,199 @@
+@import "tailwindcss";
+
+/* Local Zodiak variable fonts (copied into /public/fonts/zodiak) */
+@font-face {
+  font-family: "Zodiak";
+  src: url("/fonts/zodiak/Zodiak-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Zodiak";
+  src: url("/fonts/zodiak/Zodiak-VariableItalic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --Webapp-Purple-Purple-80: #2C223B;
+  --coauthors-Warm-Gray-Gray-40---B: #C6C4C9;
+  --Gray-60: #475569;
+  --webapp-gray-gray-30-stroke: #CBD5E1;
+  --Webapp-Orange-Orange-50: #FF8257;
+  --Webapp-Orange-Orange-30: #F79C7D;
+  --Webapp-Orange-Orange-5: #FFD7C9;
+  --room-action-text: #4A4652;
+  --Light-Radial: linear-gradient(0deg, rgba(255, 255, 255, 0.40) 0%, rgba(255, 255, 255, 0.40) 100%), radial-gradient(240.04% 148.54% at 103.55% -72.22%, #A9C9D9 0%, rgba(169, 201, 217, 0.00) 100%), radial-gradient(134.14% 157.77% at 0% 109.89%, #C5ADEB 0%, rgba(197, 173, 235, 0.00) 100%), radial-gradient(68.33% 60.58% at 29.1% 2.82%, rgba(249, 244, 238, 0.30) 0%, rgba(249, 244, 238, 0.00) 100%), radial-gradient(101.21% 263.87% at 61.61% -127.72%, #FCCB85 0%, rgba(252, 203, 133, 0.00) 100%), radial-gradient(63.87% 49.81% at 44.34% 0%, rgba(252, 166, 134, 0.30) 0%, rgba(245, 144, 117, 0.00) 100%), radial-gradient(30.47% 47.14% at 69.48% 43.82%, rgba(252, 203, 133, 0.30) 0%, rgba(252, 203, 133, 0.00) 100%), radial-gradient(51.92% 70.37% at 78.81% 87.51%, rgba(252, 166, 134, 0.30) 0%, rgba(245, 144, 117, 0.00) 100%), #F79C7D;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.primary-button {
+  border-radius: 123px;
+  background: var(--Orange-rainbow, radial-gradient(240.04% 148.54% at 103.55% -72.22%, #A9C9D9 0%, rgba(169, 201, 217, 0.00) 100%), radial-gradient(134.14% 157.77% at 0% 109.89%, #C5ADEB 0%, rgba(197, 173, 235, 0.00) 100%), radial-gradient(68.33% 60.58% at 29.1% 2.82%, rgba(249, 244, 238, 0.30) 0%, rgba(249, 244, 238, 0.00) 100%), radial-gradient(101.21% 263.87% at 61.61% -127.72%, #FCCB85 0%, rgba(252, 203, 133, 0.00) 100%), radial-gradient(63.87% 49.81% at 44.34% 0%, rgba(252, 166, 134, 0.30) 0%, rgba(245, 144, 117, 0.00) 100%), radial-gradient(30.47% 47.14% at 69.48% 43.82%, rgba(252, 203, 133, 0.30) 0%, rgba(252, 203, 133, 0.00) 100%), radial-gradient(51.92% 70.37% at 78.81% 87.51%, rgba(252, 166, 134, 0.30) 0%, rgba(245, 144, 117, 0.00) 100%), #F79C7D);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primary-button:hover:not(:disabled) {
+  box-shadow: 0px 4px 12px -2px rgba(23, 23, 23, 0.15), 0px 8px 16px -2px rgba(23, 23, 23, 0.1);
+}
+
+
+/* Work Sans font utility – use this class instead of inline fontFamily */
+.font-work-sans {
+  font-family: var(--font-work-sans), "Work Sans", sans-serif;
+}
+
+/* Join form inputs: Work Sans + vertical nudge for optical centering */
+.join-input {
+  font-family: var(--font-work-sans), "Work Sans", sans-serif;
+  padding-top: 2px;
+}
+
+/* coauthors.io/Misc/Menu-S-Regular – header BANTAE-UI label */
+.header-bantae-label {
+  font-family: var(--font-work-sans), "Work Sans", sans-serif;
+  letter-spacing: -0.06px;
+}
+
+/* coauthors.io/Misc/Menu-M-Medium – header content label (e.g. Voice room) */
+.header-content-label {
+  color: var(--Webapp-Purple-Purple-80, #2C223B);
+  /* coauthors.io/Misc/Menu-M-Medium */
+  font-family: var(--font-work-sans), "Work Sans", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 22px; /* 137.5% */
+  letter-spacing: -0.112px;
+}
+
+/* Room ID card text */
+.room-id-text {
+  font-family: "IBM Plex Mono", var(--font-ibm-plex-mono), monospace;
+}
+
+/* coauthors.io/Heading/H2-Italic – "conversation" word in titles */
+.heading-h2-italic {
+  font-family: "Zodiak", serif;
+  font-size: 36px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 119%;
+  letter-spacing: -1.8px;
+  color: var(--Webapp-Purple-Purple-80, #2C223B);
+  text-align: center;
+}
+
+/* Room: system message (e.g. "Enikő entered the chat") */
+.conversation-system-msg {
+  color: var(--coauthors-Warm-Gray-Gray-40---B, #C6C4C9);
+  text-align: center;
+  font-family: var(--font-work-sans), "Work Sans", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 140%;
+  letter-spacing: -0.28px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+/* Room: chat bubble – own messages (orange) */
+.conversation-bubble {
+  border-radius: 24px;
+  background: var(--Webapp-Orange-Orange-5, #FFD7C9);
+}
+
+/* Room: chat bubble – others (Coauthors Warm Gray Gray 5 -B) */
+.conversation-bubble-other {
+  border-radius: 24px;
+  background: #F5F5F5;
+}
+
+/* Room: action button – transparent container, text dark purplish-gray */
+.room-action-button {
+  border-radius: 4px;
+  border: 0;
+  background: transparent;
+  color: var(--room-action-text, #4A4652);
+}
+
+/* Room: icon box inside action button – 20×20 total, 4px padding → icon 12×12 */
+.room-action-icon-box {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  background: var(--Light-Radial);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  box-sizing: border-box;
+}
+.room-action-icon-box svg {
+  width: 12px;
+  height: 12px;
+}
+
+/* Room: vertical separator between controls */
+.room-control-separator {
+  width: 1px;
+  height: 1.25rem;
+  background: var(--webapp-gray-gray-30-stroke, #CBD5E1);
+  flex-shrink: 0;
+}
+
+/* Room: BUG report link */
+.bug-report-link {
+  color: var(--Webapp-Orange-Orange-50, #FF8257);
+  font-family: var(--font-work-sans), "Work Sans", sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: -0.06px;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-skip-ink: auto;
+}
+
+input::placeholder {
+  color: #475569;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
