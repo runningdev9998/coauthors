@@ -1,0 +1,17 @@
+otpauth://totp/Gmail%20-%20agiledev1729%40gmail.com:?secret=6xpswezz6ytmumd73xgexmkzst2w74wo&issuer=Gmail%20-%20agiledev1729%40gmail.com
+otpauth://totp/shawntralvaughnjobs%40gmail.com:?secret=jhw62jwxm5lwdmlk2smkgp7xzddq47kr&issuer=shawntralvaughnjobs%40gmail.com
+otpauth://totp/ryanrupprecht180%40gmail.com:?secret=xkgfflzbqwdkewgbgok7ublhzjof5nkl&issuer=ryanrupprecht180%40gmail.com
+otpauth://totp/tippinsdennis405%40gmail.com:?secret=rat3nempv7kx3d5futdcor2h2nbxjg32&issuer=tippinsdennis405%40gmail.com
+otpauth://totp/Upwork%20-%20Cody:codyhansen1130%40outlook.com?secret=V2MP4GETNFQ5FUOR&issuer=Upwork%20-%20Cody
+otpauth://totp/Maurizio%20-%20UP:maurizioiside%40outlook.com?secret=CTDPUIGIFYFTB32S&issuer=Maurizio%20-%20UP
+otpauth://totp/Jeton:quennsweett01%40gmail.com?secret=JNIFAQSOKNLFQSCIG5LEIRCTKVDECNBTI5MU2UBUGJLFEQJVKZDQ&issuer=Jeton
+otpauth://totp/Chad%20Hansen%20-%20huru:workasfree89%40gmail.com?secret=BQNTCCQVKQCGGBSN&issuer=Chad%20Hansen%20-%20huru
+otpauth://totp/Chad%20Hansen%20-%20Up:airgeep3454%40outlook.com?secret=CIAVP6IVTCKEEX3F&issuer=Chad%20Hansen%20-%20Up
+otpauth://totp/GitHub:runningdev9998%20-%20keltonfisher%40outlook.com?secret=A63P7DNOOYT4U2JK&issuer=GitHub
+otpauth://totp/GitHub:yumedev328%20-%20yumedev%40outlook.com?secret=AIJ5UMVPHNMIW2JT&issuer=GitHub
+otpauth://totp/PayPal%20-%20Denis:pastushenkodenis06%40gmail.com?secret=2CT55ATM5D23U7GM&issuer=PayPal%20-%20Denis
+otpauth://totp/Google:agiledev1729%40gmail.com?secret=u3w7copjccadhi7qkw5qvfc3rguyv6dv&issuer=Google
+otpauth://totp/CoraCote:?secret=IUBKDY4GR26ABDCX&issuer=CoraCote
+otpauth://totp/Grey:passion%20-%20passion950617%40gmail.com?secret=VBN7F4YMQ4R5J54DYRO4TZ6DDL2XZOWS&issuer=Grey
+otpauth://totp/Paypal:mihalskijigor0%40gmail.com?secret=DBW3ALEO6M7QO5ZN&issuer=Paypal
+otpauth://totp/paypal:keltonfisher1729%40outlook.com?secret=HAKQXAHFFRCTZ6CE&issuer=paypal
